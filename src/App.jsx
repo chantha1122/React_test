@@ -6,6 +6,8 @@ import { Home } from './page/Home'
 import { Contact } from './page/Contact'
 import { Service } from './page/Service'
 import { About } from './page/About'
+import { Body } from './components/body'
+import { Footer } from './components/footer'
 
 function App() {
   const fruits = ['Apple', 'Banana', 'Cherry', 'Date', 'Elderberry'];
@@ -19,6 +21,8 @@ function App() {
         <Route path="/services" element={<Service />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <Body/>
+      <Footer/>
     </>
   )
 }
